@@ -363,12 +363,16 @@ namespace BackEnd.Modules.History
 
         public async Task<IEnumerable<QuizHistoryResponse>> GetWaitingQuizHistories()
         {
+            var userId =
+                _httpContextAccessor.HttpContext?.User?.FindFirstValue(ClaimTypes.NameIdentifier)
+                ?? throw new BadHttpRequestException("User not exist");
+
             var histories = await _context.QuizHistories
                 .Include(h => h.Quiz)
                     .ThenInclude(q => q.Contents)
                         .ThenInclude(c => c.Questions)
                 .Include(h => h.User)
-                .Where(h => h.IsComplete && h.Score == null)
+                .Where(h => h.IsComplete && h.Score == null && h.UserId != userId)
                 .ToListAsync();
 
             return _mapper.Map<IEnumerable<QuizHistoryResponse>>(histories);
