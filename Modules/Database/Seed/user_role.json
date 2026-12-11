@@ -1,0 +1,26 @@
+[
+  {
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "RoleId": "7656a3a9-5ef5-44c8-a44f-c9748e1acbdc"
+  },
+  {
+    "UserId": "772abf78-af01-4975-9b7d-a003f1027c83",
+    "RoleId": "7656a3a9-5ef5-44c8-a44f-c9748e1acbdc"
+  },
+  {
+    "UserId": "065a59c8-bf8b-4da7-b959-e68a573cca41",
+    "RoleId": "78d78fd2-3ffd-453e-89dc-9ea5b418c7e0"
+  },
+  {
+    "UserId": "d4a42dfb-c36b-444a-8575-5b2f922bc179",
+    "RoleId": "78d78fd2-3ffd-453e-89dc-9ea5b418c7e0"
+  },
+  {
+    "UserId": "ca6d2e4d-7004-41bd-ad38-254e66cf154e",
+    "RoleId": "7dd0ff95-7e94-4568-97e8-cce01487419f"
+  },
+  {
+    "UserId": "e7e7ad6a-9248-44e4-9ada-70f140458f71",
+    "RoleId": "7dd0ff95-7e94-4568-97e8-cce01487419f"
+  }
+]

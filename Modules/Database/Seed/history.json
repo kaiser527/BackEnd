@@ -1,0 +1,252 @@
+[
+  {
+    "Id": "296A3AA2-A8D8-4943-0602-08DF2136EEDC",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "FC177ECA-E2ED-4185-C372-08DF1857BC99",
+    "StartedAt": "2026-10-03T10:13:12.9108686Z",
+    "ExpiresAt": "2026-10-03T10:39:52.9108686Z",
+    "SubmittedAt": "2026-10-03T10:24:53.3469970Z",
+    "IsComplete": true,
+    "Score": 2.667e1
+  },
+  {
+    "Id": "0D4607DA-FBB7-427B-0603-08DF2136EEDC",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "18B0CB6B-4787-4481-C2DD-08DF1C446B2E",
+    "StartedAt": "2026-10-03T10:46:59.3232114Z",
+    "ExpiresAt": "2026-10-03T11:31:59.3232114Z",
+    "SubmittedAt": "2026-10-03T10:47:33.3429224Z",
+    "IsComplete": true,
+    "Score": 1.0e1
+  },
+  {
+    "Id": "40735A0A-6077-489A-11FD-08DF213CAF49",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "18B0CB6B-4787-4481-C2DD-08DF1C446B2E",
+    "StartedAt": "2026-10-03T10:54:23.2329307Z",
+    "ExpiresAt": "2026-10-03T11:39:23.2329307Z",
+    "SubmittedAt": "2026-10-03T10:57:38.9381344Z",
+    "IsComplete": true,
+    "Score": 4.0e1
+  },
+  {
+    "Id": "C4294A5D-ECFE-4E28-11FE-08DF213CAF49",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "18B0CB6B-4787-4481-C2DD-08DF1C446B2E",
+    "StartedAt": "2026-10-03T11:15:21.5596985Z",
+    "ExpiresAt": "2026-10-03T12:00:21.5596985Z",
+    "SubmittedAt": "2026-10-03T11:20:34.4107932Z",
+    "IsComplete": true,
+    "Score": 7.0e1
+  },
+  {
+    "Id": "42F34F40-475A-415C-7AEE-08DF21CA17EA",
+    "UserId": "ca6d2e4d-7004-41bd-ad38-254e66cf154e",
+    "QuizId": "18B0CB6B-4787-4481-C2DD-08DF1C446B2E",
+    "StartedAt": "2026-10-04T03:46:37.8214474Z",
+    "ExpiresAt": "2026-10-04T04:31:37.8214474Z",
+    "SubmittedAt": "2026-10-04T03:50:54.8726314Z",
+    "IsComplete": true,
+    "Score": 6.0e1
+  },
+  {
+    "Id": "BAA66ECB-BAF1-4B0B-3E35-08DF21CCB6A7",
+    "UserId": "ca6d2e4d-7004-41bd-ad38-254e66cf154e",
+    "QuizId": "851083C9-36FC-4958-C2E1-08DF1C446B2E",
+    "StartedAt": "2026-10-04T04:05:23.1222688Z",
+    "ExpiresAt": "2026-10-04T04:25:23.1222688Z",
+    "SubmittedAt": "2026-10-04T04:11:29.5605620Z",
+    "IsComplete": true,
+    "Score": 7.667e1
+  },
+  {
+    "Id": "143D6860-EE50-4429-7563-08DF21F787DF",
+    "UserId": "ca6d2e4d-7004-41bd-ad38-254e66cf154e",
+    "QuizId": "216648F1-B585-4FE1-72E9-08DF12FC4C56",
+    "StartedAt": "2026-10-04T09:16:20.0521282Z",
+    "ExpiresAt": "2026-10-04T10:06:20.0521282Z",
+    "SubmittedAt": "2026-10-04T09:17:19.5862577Z",
+    "IsComplete": true,
+    "Score": 1.667e1
+  },
+  {
+    "Id": "6A6B3DAF-827E-4052-7564-08DF21F787DF",
+    "UserId": "ca6d2e4d-7004-41bd-ad38-254e66cf154e",
+    "QuizId": "851083C9-36FC-4958-C2E1-08DF1C446B2E",
+    "StartedAt": "2026-10-04T09:18:32.7067557Z",
+    "ExpiresAt": "2026-10-04T09:38:32.7067557Z",
+    "SubmittedAt": "2026-10-04T09:25:13.0369068Z",
+    "IsComplete": true,
+    "Score": 9.667e1
+  },
+  {
+    "Id": "C6AD79E0-A8F5-4EA9-062C-08DF22C676F6",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "216648F1-B585-4FE1-72E9-08DF12FC4C56",
+    "StartedAt": "2026-10-05T09:53:10.4595183Z",
+    "ExpiresAt": "2026-10-05T10:43:10.4595183Z",
+    "SubmittedAt": "2026-10-05T09:56:38.6040937Z",
+    "IsComplete": true,
+    "Score": 1.0e2
+  },
+  {
+    "Id": "306F1232-F342-491E-062D-08DF22C676F6",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "851083C9-36FC-4958-C2E1-08DF1C446B2E",
+    "StartedAt": "2026-10-05T10:04:17.1833317Z",
+    "ExpiresAt": "2026-10-05T10:24:17.1833317Z",
+    "SubmittedAt": "2026-10-05T10:09:22.6743022Z",
+    "IsComplete": true,
+    "Score": 4.333e1
+  },
+  {
+    "Id": "9A31962D-67A6-48CF-062E-08DF22C676F6",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "107C682F-E68A-4999-4005-08DF1B865195",
+    "StartedAt": "2026-10-05T10:16:13.5621341Z",
+    "ExpiresAt": "2026-10-05T10:24:33.5621341Z",
+    "SubmittedAt": "2026-10-05T10:17:31.3566458Z",
+    "IsComplete": true,
+    "Score": 4.667e1
+  },
+  {
+    "Id": "70DF647A-E02B-4C14-062F-08DF22C676F6",
+    "UserId": "065a59c8-bf8b-4da7-b959-e68a573cca41",
+    "QuizId": "216648F1-B585-4FE1-72E9-08DF12FC4C56",
+    "StartedAt": "2026-10-05T10:35:08.9640020Z",
+    "ExpiresAt": "2026-10-05T11:25:08.9640020Z",
+    "SubmittedAt": "2026-10-05T10:40:16.9589578Z",
+    "IsComplete": true,
+    "Score": 5.0e1
+  },
+  {
+    "Id": "57E37ADB-56BC-4147-0630-08DF22C676F6",
+    "UserId": "065a59c8-bf8b-4da7-b959-e68a573cca41",
+    "QuizId": "107C682F-E68A-4999-4005-08DF1B865195",
+    "StartedAt": "2026-10-05T10:44:37.3759482Z",
+    "ExpiresAt": "2026-10-05T10:52:57.3759482Z",
+    "SubmittedAt": "2026-10-05T10:45:35.8004032Z",
+    "IsComplete": true,
+    "Score": 7.333e1
+  },
+  {
+    "Id": "03B99F13-13BF-4192-3268-08DF23578E4F",
+    "UserId": "065a59c8-bf8b-4da7-b959-e68a573cca41",
+    "QuizId": "18B0CB6B-4787-4481-C2DD-08DF1C446B2E",
+    "StartedAt": "2026-10-06T03:11:46.6544689Z",
+    "ExpiresAt": "2026-10-06T03:56:46.6544689Z",
+    "SubmittedAt": "2026-10-06T03:13:30.3193331Z",
+    "IsComplete": true,
+    "Score": 6.0e1
+  },
+  {
+    "Id": "F2BBCAA4-AF2D-4A36-BC10-08DF250EDAD9",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "425E85EB-6409-4482-C374-08DF1857BC99",
+    "StartedAt": "2026-10-08T07:36:24.1269945Z",
+    "ExpiresAt": "2026-10-08T08:21:24.1269945Z",
+    "SubmittedAt": "2026-10-08T07:51:40.5406228Z",
+    "IsComplete": true,
+    "Score": 3.462e1
+  },
+  {
+    "Id": "154A08B3-1980-4D18-739B-08DF251590D2",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "FC177ECA-E2ED-4185-C372-08DF1857BC99",
+    "StartedAt": "2026-10-08T08:24:26.4009663Z",
+    "ExpiresAt": "2026-10-08T08:51:06.4009663Z",
+    "SubmittedAt": "2026-10-08T08:28:11.1654963Z",
+    "IsComplete": true,
+    "Score": 8.0e1
+  },
+  {
+    "Id": "5EE805F2-75A9-4D0C-1E7F-08DF2519177B",
+    "UserId": "065a59c8-bf8b-4da7-b959-e68a573cca41",
+    "QuizId": "425E85EB-6409-4482-C374-08DF1857BC99",
+    "StartedAt": "2026-10-08T08:49:40.8224337Z",
+    "ExpiresAt": "2026-10-08T09:34:40.8224337Z",
+    "SubmittedAt": "2026-10-08T08:55:34.1191351Z",
+    "IsComplete": true,
+    "Score": 9.231e1
+  },
+  {
+    "Id": "769747F9-23BB-48E7-281E-08DF25E4502E",
+    "UserId": "065a59c8-bf8b-4da7-b959-e68a573cca41",
+    "QuizId": "FC177ECA-E2ED-4185-C372-08DF1857BC99",
+    "StartedAt": "2026-10-09T09:04:23.7617249Z",
+    "ExpiresAt": "2026-10-09T09:31:03.7617249Z",
+    "SubmittedAt": "2026-10-09T09:05:30.4076294Z",
+    "IsComplete": true,
+    "Score": 6.667e1
+  },
+  {
+    "Id": "257A6482-586B-4DD6-1CCB-08DF25EE9560",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "3658C85C-EAD9-4A09-EEF6-08DF12FC9227",
+    "StartedAt": "2026-10-09T10:17:54.8418338Z",
+    "ExpiresAt": "2026-10-09T11:17:54.8418338Z",
+    "SubmittedAt": "2026-10-09T10:20:36.1014247Z",
+    "IsComplete": true,
+    "Score": 4.5e1
+  },
+  {
+    "Id": "93F74240-A3ED-414A-3106-08DF26B3CB94",
+    "UserId": "6c8f103e-19d8-4629-9047-b21e858326b7",
+    "QuizId": "F3532DD9-57E1-4A0C-C2DF-08DF1C446B2E",
+    "StartedAt": "2026-10-10T09:49:36.6357088Z",
+    "ExpiresAt": "2026-10-10T10:19:36.6357088Z",
+    "SubmittedAt": "2026-10-10T09:52:07.8293716Z",
+    "IsComplete": true,
+    "Score": 4.75e1
+  },
+  {
+    "Id": "979C42CA-3F4E-4AD9-7BA3-08DF26B9DFA4",
+    "UserId": "065a59c8-bf8b-4da7-b959-e68a573cca41",
+    "QuizId": "F3532DD9-57E1-4A0C-C2DF-08DF1C446B2E",
+    "StartedAt": "2026-10-10T10:33:07.2682861Z",
+    "ExpiresAt": "2026-10-10T11:03:07.2682861Z",
+    "SubmittedAt": "2026-10-10T10:41:40.6185902Z",
+    "IsComplete": true,
+    "Score": 4.75e1
+  },
+  {
+    "Id": "D50137CE-5EF4-420E-72BB-08DF277D4513",
+    "UserId": "065a59c8-bf8b-4da7-b959-e68a573cca41",
+    "QuizId": "851083C9-36FC-4958-C2E1-08DF1C446B2E",
+    "StartedAt": "2026-10-11T09:51:49.3052466Z",
+    "ExpiresAt": "2026-10-11T10:11:49.3052466Z",
+    "SubmittedAt": "2026-10-11T10:02:43.6999170Z",
+    "IsComplete": true,
+    "Score": 6.333e1
+  },
+  {
+    "Id": "1AEB7D04-3246-485E-675B-08DF27FCE56E",
+    "UserId": "065a59c8-bf8b-4da7-b959-e68a573cca41",
+    "QuizId": "FC177ECA-E2ED-4185-C372-08DF1857BC99",
+    "StartedAt": "2026-10-12T01:05:24.4182255Z",
+    "ExpiresAt": "2026-10-12T01:32:04.4182255Z",
+    "SubmittedAt": "2026-10-12T01:33:24.3292402Z",
+    "IsComplete": true,
+    "Score": 6.67
+  },
+  {
+    "Id": "05F6D319-F8BD-49BD-10B9-08DF4F840C1B",
+    "UserId": "ca6d2e4d-7004-41bd-ad38-254e66cf154e",
+    "QuizId": "FC177ECA-E2ED-4185-C372-08DF1857BC99",
+    "StartedAt": "2026-12-01T08:21:06.7269239Z",
+    "ExpiresAt": "2026-12-01T08:47:46.7269239Z",
+    "SubmittedAt": "2026-12-01T08:21:46.1052025Z",
+    "IsComplete": true,
+    "Score": 5.333e1
+  },
+  {
+    "Id": "7027D14C-9E9D-4987-4C0D-08DF54123FFE",
+    "UserId": "ca6d2e4d-7004-41bd-ad38-254e66cf154e",
+    "QuizId": "216648F1-B585-4FE1-72E9-08DF12FC4C56",
+    "StartedAt": "2026-12-07T03:29:06.9649620Z",
+    "ExpiresAt": "2026-12-07T04:19:06.9649620Z",
+    "SubmittedAt": "2026-12-07T03:29:36.0886272Z",
+    "IsComplete": true,
+    "Score": 1.0e2
+  }
+]

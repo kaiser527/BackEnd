@@ -5,9 +5,7 @@ using BackEnd.Modules.History;
 using BackEnd.Modules.QuizApp;
 using BackEnd.Modules.QuizContent;
 using BackEnd.Modules.User;
-using BackEnd.Modules.User.Entities;
 using BackEnd.Utils.Core;
-using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
 using System.Text.Json.Serialization;
@@ -84,16 +82,7 @@ builder.Services.AddSignalR();
 
 var app = builder.Build();
 
-using (var scope = app.Services.CreateScope())
-{
-    var services = scope.ServiceProvider;
-
-    var roleManager = services.GetRequiredService<RoleManager<IdentityRole>>();
-    var userManager = services.GetRequiredService<UserManager<ApplicationUser>>();
-
-    await SeedRoles.Initialize(roleManager);
-    await SeedUsers.Initialize(userManager);
-}
+await DatabaseSeeder.SeedAsync(app.Services);
 
 if (!app.Environment.IsDevelopment())
 {

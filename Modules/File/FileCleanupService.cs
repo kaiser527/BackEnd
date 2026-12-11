@@ -12,40 +12,71 @@ namespace BackEnd.Modules.File
         private readonly IServiceScopeFactory _scopeFactory = scopeFactory;
         private readonly ILogger<FileCleanupService> _logger = logger;
 
+        private static readonly TimeZoneInfo VietnamTimeZone = GetVietnamTimeZone();
+
+        private static TimeZoneInfo GetVietnamTimeZone()
+        {
+            try
+            {
+                return TimeZoneInfo.FindSystemTimeZoneById("Asia/Ho_Chi_Minh");
+            }
+            catch (TimeZoneNotFoundException)
+            {
+                return TimeZoneInfo.FindSystemTimeZoneById("SE Asia Standard Time");
+            }
+        }
+
         protected override async Task ExecuteAsync(CancellationToken stoppingToken)
         {
             while (!stoppingToken.IsCancellationRequested)
             {
-                using var scope = _scopeFactory.CreateScope();
+                try
+                {
+                    var now = TimeZoneInfo.ConvertTime(DateTime.UtcNow, VietnamTimeZone);
+                    var nextMidnight = now.Date.AddDays(1);
+                    var delay = nextMidnight - now;
 
-                var fileService = scope.ServiceProvider.GetRequiredService<FileService>();
-                var userService = scope.ServiceProvider.GetRequiredService<UserService>();
-                var quizService = scope.ServiceProvider.GetRequiredService<QuizService>();
-                var quizContentService = scope.ServiceProvider.GetRequiredService<QuizContentService>();
+                    _logger.LogInformation("Next file cleanup scheduled at {NextMidnight} Vietnam time.", nextMidnight);
 
-                await fileService.CleanupUnusedFilesAsync(
-                    FileType.Image,
-                    UploadFolder.User,
-                    await userService.GetUserImages());
+                    await Task.Delay(delay, stoppingToken);
 
-                await fileService.CleanupUnusedFilesAsync(
-                    FileType.Image,
-                    UploadFolder.Quiz,
-                    await quizService.GetQuizImages());
+                    using var scope = _scopeFactory.CreateScope();
 
-                await fileService.CleanupUnusedFilesAsync(
-                    FileType.Image,
-                    UploadFolder.Content,
-                    await quizContentService.GetQuizContentImages());
+                    var fileService = scope.ServiceProvider.GetRequiredService<FileService>();
+                    var userService = scope.ServiceProvider.GetRequiredService<UserService>();
+                    var quizService = scope.ServiceProvider.GetRequiredService<QuizService>();
+                    var quizContentService = scope.ServiceProvider.GetRequiredService<QuizContentService>();
 
-                await fileService.CleanupUnusedFilesAsync(
-                    FileType.Audio,
-                    UploadFolder.Content,
-                    await quizContentService.GetQuizContentAudios());
+                    await fileService.CleanupUnusedFilesAsync(
+                        FileType.Image,
+                        UploadFolder.User,
+                        await userService.GetUserImages());
 
-                _logger.LogInformation("Unused files cleaned.");
+                    await fileService.CleanupUnusedFilesAsync(
+                        FileType.Image,
+                        UploadFolder.Quiz,
+                        await quizService.GetQuizImages());
 
-                await Task.Delay(TimeSpan.FromHours(1), stoppingToken);
+                    await fileService.CleanupUnusedFilesAsync(
+                        FileType.Image,
+                        UploadFolder.Content,
+                        await quizContentService.GetQuizContentImages());
+
+                    await fileService.CleanupUnusedFilesAsync(
+                        FileType.Audio,
+                        UploadFolder.Content,
+                        await quizContentService.GetQuizContentAudios());
+
+                    _logger.LogInformation("Unused files cleaned.");
+                }
+                catch (OperationCanceledException) when (stoppingToken.IsCancellationRequested)
+                {
+                    break;
+                }
+                catch (Exception ex)
+                {
+                    _logger.LogError(ex, "Error occurred while cleaning unused files.");
+                }
             }
         }
     }

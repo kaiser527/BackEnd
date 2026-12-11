@@ -34,4 +34,11 @@
     <Folder Include="wwwroot\uploads\audio\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Content Update="Modules/Database/Seed/**/*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
 </Project>

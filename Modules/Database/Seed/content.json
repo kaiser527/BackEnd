@@ -1,0 +1,399 @@
+[
+  {
+    "Id": "58C36341-DD83-492F-A7F8-133B7932A1CB",
+    "Instruction": "For these questions you will have to respond in writing to an email request. You will have ten minutes to read and respond to each question.",
+    "Passage": "To: Homeowner\nFrom: Taryn Kent\nSubject: Your home\nSent: January 7\n\nHello. I've been looking at the photo gallery of your online home buyer's ad. Congratulations on trying to sell your home without a real estate agent. It is difficult (we have done it twice) but is worth the effort if you find a reasonable buyer. My sister is interested in buying a home in your region. Your home could be ideal if you are willing to negotiate the price. Your asking price is about $10, 000 above her budget. She also wants to live near an elementary school and a bus route. I'm not sure if your home is near these amenities. Could you let me know about these details? Most importantly, are you open to negotiation on the price? Please let me know when the house would be available for viewing.\n\nThank you.\nSincerely,\nTaryn Kent",
+    "AudioUrl": "",
+    "Image": "",
+    "QuizId": "E2BEADFF-EB6C-4EAD-C225-08DF1E053529",
+    "CreatedAt": "2026-12-08T03:11:42.4781697",
+    "UpdatedAt": "2026-12-08T03:11:42.4781697"
+  },
+  {
+    "Id": "A25F80AE-50DA-4337-B5B2-13B4F17C06DF",
+    "Instruction": "Part 1 - Conversations. Listen to each conversation and answer the questions. Each group of questions is associated with one audio recording. Upload the audio file for each group later.",
+    "AudioUrl": "5cc24198-d94f-40ee-839b-b7b458dbcfa3.mp3",
+    "QuizId": "B8E7CA50-66EF-41D2-C2DC-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T02:24:10.9604804",
+    "UpdatedAt": "2026-12-08T02:32:55.6126191"
+  },
+  {
+    "Id": "3D7E9FF2-6253-46F3-887F-156BC6977F9C",
+    "Instruction": "Read the passage and answer the final five questions.",
+    "Passage": "For decades, economic growth has frequently been measured through changes in gross domestic product (GDP). A rising GDP generally indicates that the total value of goods and services produced within a country has increased. Although this measure is useful for assessing economic activity, it does not reveal how income is distributed or whether improvements in production translate into better living conditions for the population.\n\nFor instance, a country may experience strong GDP growth while a large proportion of its citizens face stagnant wages, rising housing costs, or limited access to healthcare. Similarly, activities that improve quality of life but are not exchanged through formal markets, such as unpaid caregiving and volunteering, are not fully reflected in GDP figures.\n\nThese limitations have encouraged researchers and policymakers to consider broader indicators, including life expectancy, educational attainment, environmental quality, and measures of income inequality. Such indicators do not make GDP irrelevant; rather, they provide additional perspectives on national progress. Evaluating a country's development therefore requires more than a single economic figure. It involves examining whether growth is inclusive, sustainable, and capable of improving people's well-being over time.",
+    "QuizId": "7F0A15E5-0C10-49A6-4006-08DF1B865195",
+    "CreatedAt": "2026-12-08T03:35:31.6330869",
+    "UpdatedAt": "2026-12-08T03:35:31.6330869"
+  },
+  {
+    "Id": "563C5E93-3B22-4B7D-810E-158CA89348F7",
+    "Instruction": "Multiple choice questions",
+    "Passage": "",
+    "AudioUrl": "",
+    "Image": "",
+    "QuizId": "107C682F-E68A-4999-4005-08DF1B865195",
+    "CreatedAt": "2026-09-26T08:55:53.1428791",
+    "UpdatedAt": "2026-09-26T09:14:14.7434078"
+  },
+  {
+    "Id": "863B382C-92DE-44FC-979C-194C3952E51D",
+    "Instruction": "Part 2 - Photographs. Look at each photograph and choose the statement that best describes what you see. Upload one image for each question later.",
+    "Image": "455990c4-20bf-4b12-9524-89c2d3f2fd65.jpg",
+    "QuizId": "B8E7CA50-66EF-41D2-C2DC-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T02:24:10.9604804",
+    "UpdatedAt": "2026-12-08T02:37:39.6447404"
+  },
+  {
+    "Id": "0BDCFF72-4461-46EF-AAE8-1EF18BFE1179",
+    "Instruction": "Read the passage carefully and answer the questions that follow.",
+    "Passage": "Urban green spaces are often regarded as decorative features of modern cities. However, their contribution extends far beyond aesthetic improvement. Parks, community gardens, and tree-lined streets can reduce the urban heat island effect by providing shade and releasing moisture into the atmosphere. They also absorb some pollutants and create habitats for wildlife.\n\nDespite these benefits, access to green spaces is not distributed equally. In many cities, wealthier neighborhoods have larger parks and more tree coverage than lower-income districts. This imbalance has raised concerns about environmental justice. Residents without nearby green spaces may experience higher temperatures, poorer air quality, and fewer opportunities for outdoor recreation.\n\nSome local governments have responded by investing in neglected neighborhoods. Nevertheless, simply building a park does not guarantee that existing residents will benefit. If the area becomes more desirable and housing costs rise, long-term residents may be forced to move away. This process, sometimes called green gentrification, demonstrates that environmental improvements must be accompanied by policies that protect vulnerable communities.",
+    "QuizId": "7F0A15E5-0C10-49A6-4006-08DF1B865195",
+    "CreatedAt": "2026-12-08T03:35:31.6330869",
+    "UpdatedAt": "2026-12-08T03:35:31.6330869"
+  },
+  {
+    "Id": "B685D552-1C54-4834-810D-247E27617DF1",
+    "Instruction": "Read the following statement and choose the best answer for each question.",
+    "Image": "6a911027-4a72-4785-895b-0594a54e7049.jpg",
+    "QuizId": "851083C9-36FC-4958-C2E1-08DF1C446B2E",
+    "CreatedAt": "2026-10-04T03:59:19.2849229",
+    "UpdatedAt": "2026-10-04T04:06:46.6909437"
+  },
+  {
+    "Id": "79053912-E0B0-42D1-BB55-27D00E96D868",
+    "Instruction": "View an image and answer question",
+    "Passage": "",
+    "AudioUrl": "",
+    "Image": "147ce7fc-2bcb-4746-832a-9869d9c34204.jpg",
+    "QuizId": "216648F1-B585-4FE1-72E9-08DF12FC4C56",
+    "CreatedAt": "2026-10-04T04:15:24.6687790",
+    "UpdatedAt": "2026-10-04T04:15:24.6687790"
+  },
+  {
+    "Id": "60811AC8-B1F5-4525-8B60-2E9F0EB2AE73",
+    "Instruction": "Listen to five short talks or announcements. Each talk is followed by three questions. Choose the best answer (A, B, C, or D). Questions 16–30.",
+    "Passage": "",
+    "AudioUrl": "76eb43e0-b6a4-48a4-a6e4-a5845e9a9f01.mp3",
+    "QuizId": "B692C844-8CBF-48FE-C221-08DF1E053529",
+    "CreatedAt": "2026-12-08T04:17:16.0758538",
+    "UpdatedAt": "2026-12-08T06:47:54.2302150"
+  },
+  {
+    "Id": "C1212902-CB01-47C5-9B7A-33D681EEBFB3",
+    "Instruction": "Select the best answer to complete each sentence.",
+    "QuizId": "7F0A15E5-0C10-49A6-4006-08DF1B865195",
+    "CreatedAt": "2026-12-08T03:35:31.6330869",
+    "UpdatedAt": "2026-12-08T03:35:31.6330869"
+  },
+  {
+    "Id": "BCF95517-8EEF-4E15-8F7D-384358CCC529",
+    "Instruction": "Listen to the audio and choose the best answer for each question.",
+    "AudioUrl": "187587df-10bd-44a6-8e9c-cdf4a19925c3.mp3",
+    "QuizId": "425E85EB-6409-4482-C374-08DF1857BC99",
+    "CreatedAt": "2026-10-06T06:33:01.5792843",
+    "UpdatedAt": "2026-10-06T06:40:25.6307484"
+  },
+  {
+    "Id": "C262E78A-2BA7-47E5-8321-5576292DB3C8",
+    "Instruction": "Read the following email and answer the questions.",
+    "Passage": "Read the passage\n\nTo: All Employees\n\nFrom: Daniel Kim, Operations Manager\n\nDate: September 27\n\nSubject: Office Relocation and New Working Arrangements\n\nDear Employees,\n\nAs many of you know, our company will be moving to a new office building at Riverfront Business Center next month. The move is scheduled to take place from October 18 to October 20, and normal office operations at our current location will end at 6:00 p.m. on October 17. Employees are not expected to work during the moving period unless they have been specifically asked to assist the Operations Department.\n\nThe new office is approximately two kilometers from our current building and is located next to the Green Line subway station. Because parking at the new building is more limited than at our current location, employees are encouraged to use public transportation whenever possible. The company has negotiated a discounted monthly subway pass with the transportation authority. Employees interested in receiving the discount should complete the online application form by October 5.\n\nSeveral changes will also be made to the office layout. The sales and marketing departments will be located on the seventh floor, while the finance and human resources departments will share the eighth floor. A new training center will occupy part of the ninth floor. The training center will include three meeting rooms and a computer laboratory that employees can reserve for workshops and presentations.\n\nIn addition, the company is introducing a hybrid working policy beginning November 1. Under the new policy, employees whose positions do not require them to be physically present in the office may work remotely up to two days per week. However, remote work must be approved by each employee's department manager in advance. Employees who work remotely are still expected to attend important meetings, either in person or through video conferencing.\n\nTo help employees become familiar with the new arrangements, the Human Resources Department will hold orientation sessions on October 10 and October 14. The sessions will cover building access, meeting-room reservations, security procedures, and the new remote-working policy. Attendance is not mandatory, but employees who are new to the company or who frequently reserve meeting rooms are strongly encouraged to participate.\n\nEmployees should pack their personal belongings before leaving the current office on October 17. The moving company will transport company-owned equipment, including computers, printers, and office furniture. Employees should not move any company equipment themselves. If you have questions about the relocation, please contact the Operations Department at extension 245 or send an email to relocation@brightway.com.\n\nWe appreciate everyone's cooperation and patience during this transition. We believe that the new office and working arrangements will provide a more comfortable and flexible environment for everyone.\n\nSincerely,\n\nDaniel Kim\n\nOperations Manager",
+    "QuizId": "18B0CB6B-4787-4481-C2DD-08DF1C446B2E",
+    "CreatedAt": "2026-09-27T09:08:44.2512803",
+    "UpdatedAt": "2026-09-27T09:08:44.2512803"
+  },
+  {
+    "Id": "10B8776F-E4E9-4989-B37D-55E56E686E87",
+    "Instruction": "Choose the best answer to complete each conditional sentence.",
+    "QuizId": "336A7A2D-5363-4C05-C2DE-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T03:50:50.0690819",
+    "UpdatedAt": "2026-12-08T03:50:50.0690819"
+  },
+  {
+    "Id": "8714F339-FDD4-424E-9B79-606EF58A833E",
+    "Instruction": "Write an essay responding to the following topic. Give reasons and examples to support your opinion.",
+    "Image": "76d36ba7-0883-4462-b3a5-4087d013d31c.jpg",
+    "QuizId": "425E85EB-6409-4482-C374-08DF1857BC99",
+    "CreatedAt": "2026-10-06T06:33:01.5792843",
+    "UpdatedAt": "2026-10-06T06:46:11.6365315"
+  },
+  {
+    "Id": "AC2FCFB0-E8B4-4845-8547-638386B1F5C5",
+    "Instruction": "Text questions",
+    "Passage": "",
+    "AudioUrl": "",
+    "Image": "",
+    "QuizId": "107C682F-E68A-4999-4005-08DF1B865195",
+    "CreatedAt": "2026-09-27T02:39:32.7790480",
+    "UpdatedAt": "2026-09-27T02:39:32.7790480"
+  },
+  {
+    "Id": "08C03581-764C-4668-896B-6B33AB06C67D",
+    "Instruction": "Read the passage and choose the best answer. For True/False questions, decide whether each statement agrees with the passage.",
+    "Passage": "The rapid development of artificial intelligence has transformed the way organizations process information and make decisions. Algorithms can identify patterns in enormous datasets, perform repetitive tasks, and generate predictions more quickly than human analysts. In fields such as medicine, finance, and logistics, these capabilities can improve efficiency and support complex decision-making.\n\nHowever, the reliability of an algorithm depends heavily on the quality of the data used to train it. If historical data contains discrimination or systematic errors, an algorithm may reproduce or even amplify those problems. For example, a recruitment system trained on records from a company that historically favored certain groups may rank candidates unfairly, despite appearing technically objective.\n\nAnother concern is accountability. When an automated system makes a harmful decision, it may be difficult to determine who should be held responsible: the developer, the organization using the system, or the individuals who approved its deployment. Experts therefore argue that transparency, regular audits, and meaningful human oversight are essential. Artificial intelligence can assist human judgment, but it should not automatically replace responsibility for consequential decisions.",
+    "QuizId": "7F0A15E5-0C10-49A6-4006-08DF1B865195",
+    "CreatedAt": "2026-12-08T03:35:31.6330869",
+    "UpdatedAt": "2026-12-08T03:35:31.6330869"
+  },
+  {
+    "Id": "D7917851-4017-4CFF-9731-6D8FBDFE318B",
+    "Instruction": "Choose the grammatically correct or most appropriate option.",
+    "QuizId": "7F0A15E5-0C10-49A6-4006-08DF1B865195",
+    "CreatedAt": "2026-12-08T03:35:31.6330869",
+    "UpdatedAt": "2026-12-08T03:35:31.6330869"
+  },
+  {
+    "Id": "BE065FB1-90D2-4545-820B-767F03910B0E",
+    "Instruction": "True/False questions",
+    "Passage": "",
+    "AudioUrl": "",
+    "Image": "",
+    "QuizId": "107C682F-E68A-4999-4005-08DF1B865195",
+    "CreatedAt": "2026-09-27T04:09:09.9126117",
+    "UpdatedAt": "2026-09-27T04:09:09.9126117"
+  },
+  {
+    "Id": "E7E96C7F-2F33-485E-9D7A-7793F644819C",
+    "Instruction": "Choose the correct participle, infinitive, or gerund construction.",
+    "QuizId": "336A7A2D-5363-4C05-C2DE-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T03:50:50.0690819",
+    "UpdatedAt": "2026-12-08T03:50:50.0690819"
+  },
+  {
+    "Id": "44C79FEE-7507-4470-8110-7B4AAAC4B7DC",
+    "Instruction": "Listen and type what you hear",
+    "Passage": "",
+    "AudioUrl": "f5f95e32-13fb-49a0-8e99-4108891b4512.mp3",
+    "Image": "",
+    "QuizId": "FC177ECA-E2ED-4185-C372-08DF1857BC99",
+    "CreatedAt": "2026-09-25T10:12:34.9243802",
+    "UpdatedAt": "2026-09-26T04:19:50.6558099"
+  },
+  {
+    "Id": "62709DA6-9DBE-46D6-9AAC-7E4835F35ED1",
+    "Instruction": "Read the passage carefully and answer Questions 1–10. Choose the correct answer A, B, C or D.",
+    "Passage": "THE FUTURE OF SUSTAINABLE CITIES\n\nAs the world's population continues to grow, more people are moving from rural areas to cities in search of better employment opportunities, education, and healthcare. According to urban development researchers, this trend is expected to continue over the coming decades. Although cities offer many advantages, rapid urbanization also creates serious challenges, including traffic congestion, air pollution, housing shortages, and increased pressure on public services. As a result, governments and urban planners are beginning to reconsider how cities should be designed and managed.\n\nOne important solution is the development of sustainable cities. A sustainable city is designed to meet the needs of its current population without reducing the ability of future generations to meet their own needs. This approach involves several important factors, such as protecting the environment, improving public transportation, creating green spaces, and using energy more efficiently. Instead of focusing only on economic growth, sustainable urban planning considers the long-term quality of life of residents.\n\nPublic transportation plays an essential role in making cities more sustainable. In many large cities, private cars are responsible for a significant amount of air pollution and traffic congestion. To address this problem, some governments have invested in underground railway systems, electric buses, and cycling infrastructure. These alternatives encourage residents to use fewer private vehicles. However, simply building new transportation systems is not enough. Public transportation must also be affordable, reliable, and convenient if people are expected to change their daily habits.\n\nGreen spaces are another important feature of sustainable urban development. Parks, gardens, and tree-lined streets provide residents with places to exercise, relax, and interact with their communities. In addition, plants absorb carbon dioxide and help reduce the temperature in densely populated areas. This is particularly valuable during extremely hot summers, when buildings and roads can retain large amounts of heat. Some cities have even introduced rooftop gardens and vertical forests to increase the amount of vegetation without requiring additional land.\n\nTechnology is also changing the way modern cities operate. Smart traffic systems can monitor road conditions and adjust traffic lights to reduce unnecessary waiting times. Sensors can detect problems in water distribution systems, helping authorities repair leaks before large quantities of water are wasted. Furthermore, smart electricity networks can distribute energy more efficiently and reduce unnecessary consumption. Nevertheless, these technologies require significant investment and skilled workers to maintain them.\n\nDespite these developments, sustainable cities cannot be created by governments alone. Businesses, local communities, and individual residents must also participate. People can contribute by recycling household waste, saving electricity, using public transportation, and supporting environmentally responsible businesses. Local authorities should also listen to residents before making major decisions about urban development. Projects that look attractive on paper may fail if they do not respond to the actual needs of the people who live there.\n\nUltimately, building a sustainable city is a long-term process rather than a single construction project. It requires cooperation, careful planning, financial investment, and a willingness to change established habits. Cities that successfully balance economic development, environmental protection, and social well-being will be better prepared to face the challenges of the future.",
+    "QuizId": "4491B984-DD97-422C-9FB1-08DF185BD936",
+    "CreatedAt": "2026-12-08T02:00:32.4048774",
+    "UpdatedAt": "2026-12-08T02:00:32.4048774"
+  },
+  {
+    "Id": "2402BCB0-C804-4D69-8556-7EF011D8C66E",
+    "Instruction": "Read the following passage and choose the best answer or decide whether each statement is true or false.",
+    "Passage": "The Greenfield Community Center will be closed for renovations from October 15 to October 30. During this period, the main hall, meeting rooms, and fitness center will be unavailable. However, the outdoor sports area will remain open to residents. The renovation project will include new lighting, updated equipment, and improvements to the building's heating system. The center manager expects the work to be completed by October 30, and all regular activities are scheduled to resume on October 31. Residents who have questions about the renovation can contact the community center by phone or email.",
+    "QuizId": "425E85EB-6409-4482-C374-08DF1857BC99",
+    "CreatedAt": "2026-10-06T06:33:01.5792843",
+    "UpdatedAt": "2026-10-06T06:33:01.5792843"
+  },
+  {
+    "Id": "95281E12-CC63-4941-AA95-8A46DDA5110D",
+    "Instruction": "In questions 1-5 you will be asked to write sentences based on pictures. Each picture will have two words that you must use in your sentence. You can change the forms of the words. You will be scored on grammar as well as on the relevance of the sentence to the picture.",
+    "Passage": "",
+    "AudioUrl": "",
+    "Image": "6ca72c79-fd48-463a-bbdf-7be2a1b14575.jpg",
+    "QuizId": "E2BEADFF-EB6C-4EAD-C225-08DF1E053529",
+    "CreatedAt": "2026-12-08T03:07:06.1657756",
+    "UpdatedAt": "2026-12-08T03:07:30.4529514"
+  },
+  {
+    "Id": "3CE2F252-B08A-4DAE-9F4B-8FDFA2EFE6D2",
+    "Instruction": "Part 3 - Short Talks. Listen to each announcement, advertisement, or recorded message and answer the questions. Upload the audio files later.",
+    "AudioUrl": "60ed7f2b-4273-4f5b-8a28-8ac6ca7537a2.mp3",
+    "QuizId": "B8E7CA50-66EF-41D2-C2DC-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T02:24:10.9604804",
+    "UpdatedAt": "2026-12-08T02:40:31.9051825"
+  },
+  {
+    "Id": "4867A3E9-6B3A-486F-A124-9040CC8DCFF2",
+    "Instruction": "Listen and type what you hear",
+    "Passage": "",
+    "AudioUrl": "159bd9b4-91b3-4642-a36b-18ec3604e6e1.mp3",
+    "Image": "",
+    "QuizId": "FC177ECA-E2ED-4185-C372-08DF1857BC99",
+    "CreatedAt": "2026-09-25T10:26:44.3679006",
+    "UpdatedAt": "2026-09-26T04:19:50.6558099"
+  },
+  {
+    "Id": "06BAC985-4E38-45A6-B93F-9B74C50C0F83",
+    "Instruction": "Listen to five conversations. Each conversation is followed by three questions. Choose the best answer (A, B, C, or D). Questions 1–15.",
+    "Passage": "",
+    "AudioUrl": "4cc27057-205d-4299-83b7-8c1e3b8931af.mp3",
+    "QuizId": "B692C844-8CBF-48FE-C221-08DF1E053529",
+    "CreatedAt": "2026-12-08T04:17:16.0758538",
+    "UpdatedAt": "2026-12-08T06:47:54.2302150"
+  },
+  {
+    "Id": "33B5C009-3E7B-4A32-978D-A0AF721FAFE2",
+    "Instruction": "Listen to the audio and answer Questions 1–40. The recording has four sections. In a real IELTS test, the recording is played once. Choose A, B, C or D for each question.",
+    "AudioUrl": "b0bf3ff2-7e44-4bf9-8f50-27cfdab08186.mp3",
+    "QuizId": "F3532DD9-57E1-4A0C-C2DF-08DF1C446B2E",
+    "CreatedAt": "2026-10-10T09:47:48.5470764",
+    "UpdatedAt": "2026-10-10T09:48:48.1215013"
+  },
+  {
+    "Id": "6ABDF401-4043-4E7A-B5F9-A19BFA39AD97",
+    "Instruction": "Read the passage and answer Questions 1–30. Questions 1–8: choose the most suitable heading for each paragraph from the options provided. Questions 9–16: decide whether each statement is TRUE, FALSE. Questions 17–23: choose the correct answer A, B, C, or D. Questions 24–30: complete each sentence by choosing the correct answer A, B, C, or D.",
+    "Passage": "Restoring Urban Rivers: Challenges and Opportunities\n\nA. For much of the nineteenth and twentieth centuries, rivers flowing through expanding cities were regarded primarily as practical resources. They supplied water, supported manufacturing and provided routes for transporting goods. As urban populations increased, however, many rivers became heavily polluted by industrial waste, untreated sewage and chemicals from agricultural activities upstream. In some places, authorities responded by constructing concrete channels to control flooding and prevent rivers from interfering with new developments. These projects often improved the efficiency of urban infrastructure, but they also separated communities from their natural waterways. By the late twentieth century, growing awareness of environmental damage encouraged planners to reconsider whether rivers should serve only economic purposes or whether they could also support wildlife, recreation and public health.\n\nB. Early restoration projects frequently concentrated on removing visible rubbish and improving water quality. These measures were important, yet scientists gradually recognised that a river could appear clean while remaining ecologically unhealthy. Many aquatic organisms depend on a combination of suitable water temperatures, oxygen levels, natural riverbanks and connections between different habitats. Concrete channels may allow water to flow efficiently, but they often remove shallow areas where fish feed and reproduce. They can also prevent smaller organisms from moving between the river and nearby wetlands. Consequently, modern restoration projects increasingly seek to recreate the physical processes that allow rivers to function naturally rather than simply improving their appearance. This approach requires a broader understanding of the river as part of an interconnected ecosystem.\n\nC. One major obstacle to urban river restoration is the limited space available in densely developed areas. Buildings, roads, underground utilities and transport networks may occupy land that would otherwise be used to create natural riverbanks or floodplains. Purchasing this land can be prohibitively expensive, particularly in commercial districts. Some cities have therefore adopted a gradual approach, restoring short sections of a river whenever redevelopment creates an opportunity. Although this strategy can produce valuable local improvements, isolated restored sections may have limited ecological impact if the surrounding river remains heavily modified. Wildlife may be unable to travel safely between suitable habitats, and pollution entering from untreated sections can undermine improvements elsewhere. Successful planning must therefore consider the entire river system, even when restoration can only be carried out in stages.\n\nD. Flood management presents another challenge. Natural rivers periodically overflow their banks, spreading water across floodplains and allowing it to soak into the ground. In urban environments, however, floods can threaten homes, businesses and essential services. Traditional engineering solutions have often attempted to move water downstream as quickly as possible through deeper channels and higher concrete barriers. While such structures may protect particular locations, they can increase water speeds and transfer flood risks to communities farther along the river. An alternative approach involves giving rivers more space in carefully selected areas. Parks, wetlands and specially designed open spaces can temporarily store excess water during heavy rainfall. These features may also provide recreational opportunities and habitats for wildlife. Nevertheless, they cannot eliminate every flood risk, especially when rainfall exceeds the capacity of the available storage areas.\n\nE. Water quality remains a complicated issue because pollution does not necessarily originate within the city itself. Rainwater running off roads can carry oil, metals and other contaminants into drains that discharge into rivers. Agricultural fertilisers and pesticides may travel considerable distances through tributaries before reaching an urban area. During intense rainfall, sewage systems can sometimes release untreated or partially treated wastewater when their capacity is exceeded. Addressing these problems requires coordination among multiple authorities, including municipal governments, water companies and agricultural regulators. Monitoring stations can help identify changes in pollution levels, but collecting information is not sufficient unless officials use it to identify sources and enforce appropriate measures. Furthermore, improvements in one pollutant do not automatically mean that all aspects of water quality have improved.\n\nF. Community involvement has become an important element of many restoration programmes. Residents can report illegal dumping, participate in riverbank clean-ups and contribute observations about changes in local wildlife. Schools sometimes use restored rivers as outdoor classrooms, giving students opportunities to study ecology and water management directly. Public participation can also increase political support for long-term environmental spending. However, community enthusiasm does not always translate into sustained involvement. Clean-up events may attract large numbers of volunteers initially, but attendance can decline if participants see little evidence of progress. Projects are therefore more likely to maintain public interest when organisers communicate their objectives clearly, publish monitoring results and provide regular opportunities for people to contribute. Consultation is particularly important when proposed changes affect access to riverside land or established local activities.\n\nG. Economic assessments of river restoration are often difficult because many of its benefits do not have an obvious market price. Reducing flood damage may produce measurable financial savings, and improved public spaces can sometimes increase nearby property values. Other benefits, such as greater biodiversity, opportunities for environmental education and improved access to nature, are harder to express in monetary terms. Critics sometimes argue that restoration is too expensive when compared with conventional engineering projects. Supporters respond that a narrow calculation may overlook long-term maintenance costs, the economic consequences of flooding and the social value of accessible green spaces. The results also depend on who receives the benefits and who pays for the work. If property values rise substantially after restoration, existing residents may face higher rents and eventually be forced to move away from the improved area.\n\nH. The future of urban river restoration will depend on the ability of cities to combine ecological knowledge with realistic financial and social planning. Climate change is expected to alter rainfall patterns in many regions, making it more difficult to design systems based entirely on historical weather records. Restoration projects must therefore be adaptable, allowing authorities to modify flood-management measures as new evidence becomes available. Long-term success also requires maintenance after the initial construction work has finished. Newly created wetlands may need vegetation management, monitoring equipment requires regular inspection, and damaged riverbanks may need repair. No single restoration design is suitable for every location. Nevertheless, projects that consider ecological connections, community needs and changing environmental conditions can help transform urban rivers from neglected infrastructure into valuable parts of city life.",
+    "QuizId": "3658C85C-EAD9-4A09-EEF6-08DF12FC9227",
+    "CreatedAt": "2026-10-09T10:12:09.1525588",
+    "UpdatedAt": "2026-10-09T10:12:09.1525588"
+  },
+  {
+    "Id": "5A26BE23-0635-468E-86EA-A3CC3428D13D",
+    "Instruction": "Choose the grammatically correct option. Focus on inversion and emphasis.",
+    "QuizId": "336A7A2D-5363-4C05-C2DE-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T03:50:50.0690819",
+    "UpdatedAt": "2026-12-08T03:50:50.0690819"
+  },
+  {
+    "Id": "B174156D-C7D4-463C-BCCE-A51D170C8F76",
+    "Instruction": "Choose the most accurate option, paying attention to emphasis, passive structures, and word order.",
+    "QuizId": "336A7A2D-5363-4C05-C2DE-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T03:50:50.0690819",
+    "UpdatedAt": "2026-12-08T03:50:50.0690819"
+  },
+  {
+    "Id": "8F1CC67B-1B79-4DE6-ADE5-A99FA89D1B75",
+    "Instruction": "True false questions",
+    "Passage": "",
+    "AudioUrl": "b4f068e9-ef49-479d-9626-97fda000465c.mp3",
+    "Image": "",
+    "QuizId": "FC177ECA-E2ED-4185-C372-08DF1857BC99",
+    "CreatedAt": "2026-09-27T02:57:35.1092252",
+    "UpdatedAt": "2026-09-27T02:57:35.1092252"
+  },
+  {
+    "Id": "2ACFA695-4EB5-436A-A27D-AA0DBD6F9D6C",
+    "Instruction": "Part 4 - Text Completion. Read the following business texts and choose the best answers. Some questions require you to write your own response.",
+    "Passage": "OFFICE RENOVATION NOTICE\n\nDear Employees,\n\nWe are pleased to announce that the renovation of our main office will begin on September 12. During this period, several departments will temporarily relocate to the second floor. The renovation is expected to last approximately three weeks.\n\nEmployees are requested to remove all personal belongings from their desks before September 10. The administration department will provide boxes for packing office materials. _____(1)_____.\n\nAlthough some areas will be unavailable during the renovation, employees can continue their normal duties. Please contact the facilities team if you experience any problems accessing office equipment.\n\nThank you for your cooperation and understanding.\n\nHuman Resources Department",
+    "QuizId": "B8E7CA50-66EF-41D2-C2DC-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T02:24:10.9604804",
+    "UpdatedAt": "2026-12-08T02:25:24.0211322"
+  },
+  {
+    "Id": "9C22F642-3462-46F4-87FB-ABEB9099E645",
+    "Instruction": "Read the passage and answer Questions 1–30. Questions 1–8: choose the most suitable heading for each paragraph. Questions 9–16: decide whether each statement is TRUE, FALSE. according to the passage. Questions 17–23: choose the correct answer A, B, C, or D. Questions 24–30: complete each sentence by choosing the correct answer A, B, C, or D.",
+    "Passage": "The Science of Sleep and Human Performance\n\nA. Sleep occupies approximately one-third of the average human lifespan, yet for centuries its biological importance remained poorly understood. In many societies, sleep was regarded as a passive state in which the body simply stopped functioning until morning. The development of scientific instruments capable of recording brain activity gradually challenged this assumption. Researchers discovered that sleep involves several distinct stages, each associated with characteristic patterns of brain activity and physiological changes. Rather than being switched off, the brain continues to perform a range of processes while a person sleeps. These findings helped establish sleep as an active biological condition essential to normal human functioning. Today, scientists investigate sleep not only to understand its role in health but also to explore its influence on learning, memory, emotional regulation and everyday decision-making.\n\nB. Human sleep follows a roughly repeating pattern consisting of non-rapid eye movement sleep and rapid eye movement sleep, commonly known as REM sleep. Non-REM sleep includes several stages, ranging from lighter sleep to deeper periods during which a sleeping person is generally more difficult to awaken. REM sleep is associated with rapid movements of the eyes and increased brain activity. Although researchers have identified these broad patterns, the exact functions of individual stages remain under investigation. Deep sleep appears to contribute to physical recovery and certain aspects of memory, while REM sleep has been associated with emotional processing and other cognitive functions. However, sleep stages do not operate independently, and their relative proportions change throughout the night. A complete understanding of sleep therefore requires scientists to examine the interaction between different stages rather than treating each one as an isolated process.\n\nC. One of the most widely studied functions of sleep is its relationship with memory. Information acquired during the day is not necessarily stored permanently as soon as it is learned. Instead, some memories appear to become more stable through processes that take place during subsequent sleep. In laboratory experiments, participants who sleep after learning certain tasks often perform better later than those who remain awake for an equivalent period. Researchers believe that the sleeping brain may reactivate patterns of neural activity associated with earlier experiences, helping to strengthen selected connections. Nevertheless, the relationship is complex. Different kinds of memory may depend on different sleep stages, and improvements can also be influenced by attention, motivation and the quality of the original learning experience. Sleep should therefore be understood as one important part of memory formation rather than a guarantee that all newly acquired information will be retained.\n\nD. Sleep also influences the way people respond to emotional experiences. Following a stressful event, adequate sleep may help individuals process what happened and respond more appropriately to similar situations in the future. By contrast, insufficient sleep can make people more emotionally reactive, increasing the likelihood that relatively minor difficulties will produce strong negative responses. Some studies have reported changes in activity within brain regions involved in emotional regulation after sleep deprivation. However, researchers caution that these findings do not mean that sleep alone determines emotional health. Personal circumstances, social relationships and existing psychological conditions can all affect how an individual responds to stress. Moreover, people differ in their sensitivity to sleep loss. While some individuals report substantial changes after a short period of inadequate sleep, others appear less affected on certain tasks. Such differences make it difficult to establish one universal threshold at which sleep deprivation produces the same effects in everyone.\n\nE. Modern lifestyles have changed the conditions under which many people sleep. Electric lighting allows activities to continue long after sunset, while smartphones and computers provide continuous access to information and entertainment. Exposure to light in the evening can influence the body's internal timing system, including the release of melatonin, a hormone involved in regulating sleep. Engaging activities may also delay bedtime, reducing the total time available for rest. Nevertheless, screens do not affect everyone in precisely the same way. The timing and intensity of exposure, the content being viewed and an individual's daily routine can all influence the outcome. Researchers also distinguish between a direct effect on sleep physiology and the indirect effect of using a device for an extended period instead of sleeping. Consequently, recommendations about technology use are most useful when they consider both biological mechanisms and everyday behaviour.\n\nF. Another important area of research concerns differences in sleep requirements. Public health guidance often recommends that adults obtain approximately seven to nine hours of sleep each night, but individual needs vary with age, health and other circumstances. Adolescents generally require more sleep than adults, partly because of ongoing development. Older adults may experience changes in sleep timing and continuity, although this does not necessarily mean that they need dramatically less sleep. Genetic differences may also influence how much sleep a person can lose before experiencing noticeable difficulties. However, people are not always reliable judges of their own performance after repeated sleep restriction. Some individuals become accustomed to feeling tired and may underestimate the extent to which their attention and reaction times have deteriorated. For this reason, researchers often combine self-reports with objective measurements when investigating the consequences of insufficient sleep.\n\nG. Sleep deprivation can have serious consequences in workplaces where sustained attention is essential. Drivers, medical professionals, machine operators and other workers may make errors when fatigue reduces their ability to respond quickly to unexpected events. A particularly concerning feature of sleep loss is that performance can deteriorate without the affected person fully recognising the change. Organisations have therefore introduced various strategies, including work schedules designed to allow adequate rest, education about fatigue and systems for reporting dangerous levels of tiredness. Short naps may improve alertness temporarily in some circumstances, but they cannot always compensate for prolonged sleep restriction. Caffeine can also increase wakefulness for a limited period, yet its effects vary and late consumption may make subsequent sleep more difficult. Effective fatigue management therefore depends on a combination of sensible scheduling, appropriate working conditions and individual awareness rather than reliance on one simple remedy.\n\nH. Although research has greatly expanded scientific understanding of sleep, many questions remain unanswered. Scientists continue to investigate why sleep appears to serve several functions simultaneously and how these functions interact with the immune system, metabolism and brain development. Long-term studies are particularly valuable because they can reveal relationships between habitual sleep patterns and later health outcomes. However, observational evidence cannot always establish whether insufficient sleep directly causes a particular condition or whether other factors contribute to both. Controlled experiments can clarify some mechanisms, but they may be limited by short study periods or artificial laboratory conditions. Future progress is likely to depend on combining several research methods and recognising differences among individuals. Ultimately, sleep science is not simply concerned with establishing an ideal number of hours. It also seeks to explain the conditions that support restorative sleep and how people can adapt their routines to maintain health and performance across different stages of life.",
+    "QuizId": "3658C85C-EAD9-4A09-EEF6-08DF12FC9227",
+    "CreatedAt": "2026-10-09T10:12:09.1525588",
+    "UpdatedAt": "2026-10-09T10:12:09.1525588"
+  },
+  {
+    "Id": "508DE2EA-F269-4023-A372-AE628B27098C",
+    "Instruction": "Part 5 - Question and Response. Listen to each question or statement and choose the most appropriate response. Upload the corresponding audio files later.",
+    "AudioUrl": "98fab8b2-e1a9-4144-a32c-283e3ef01d21.mp3",
+    "QuizId": "B8E7CA50-66EF-41D2-C2DC-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T02:24:10.9604804",
+    "UpdatedAt": "2026-12-08T02:51:01.4303528"
+  },
+  {
+    "Id": "58620EB1-E56D-468C-9C33-AF7517E3375D",
+    "Instruction": "Choose the best answer (A, B, C, or D) to complete each sentence.",
+    "QuizId": "7F0A15E5-0C10-49A6-4006-08DF1B865195",
+    "CreatedAt": "2026-12-08T03:35:31.6330869",
+    "UpdatedAt": "2026-12-08T03:35:31.6330869"
+  },
+  {
+    "Id": "4715752A-2693-4AE7-B040-B19FE218FB68",
+    "Instruction": "Read the passage carefully and answer Questions 11–20. Choose the correct answer A, B, C or D.",
+    "Passage": "HOW TECHNOLOGY IS TRANSFORMING EDUCATION\n\nEducation has changed significantly over the past few decades. In the past, most students depended heavily on printed textbooks, classroom lectures, and face-to-face discussions with teachers. Although these traditional methods remain important, the development of digital technology has introduced new opportunities for learning. Today, students can access educational materials through computers, smartphones, and tablets, allowing them to study in ways that were difficult to imagine in previous generations.\n\nOne of the most noticeable changes is the growth of online learning. Students no longer need to travel to a physical classroom to attend every lesson. Many educational institutions offer online courses that allow learners to study from almost anywhere. This is particularly beneficial for people who live in remote areas, have full-time jobs, or cannot attend traditional classes because of family responsibilities. They can often choose when to study and organize their schedules according to their personal circumstances.\n\nAnother advantage of digital education is access to a wide range of learning resources. Online libraries, educational videos, interactive exercises, and digital dictionaries provide students with additional ways to understand difficult subjects. For example, a student who struggles to understand a scientific concept in a textbook may find an animated video that explains the same idea more clearly. Some platforms also provide immediate feedback, helping learners identify mistakes and understand which areas require further practice.\n\nArtificial intelligence is becoming increasingly common in education. Certain learning platforms can analyze a student's performance and recommend activities based on individual strengths and weaknesses. If a learner repeatedly makes mistakes with a particular grammar rule, the platform may provide additional exercises on that topic. This approach is sometimes called personalized learning because educational activities are adjusted to suit individual needs. However, artificial intelligence should support teachers rather than completely replace them. Teachers provide emotional support, encourage critical thinking, and understand social situations that automated systems may not recognize.\n\nDespite its advantages, technology in education also creates several problems. One major concern is the digital divide. Not every student has access to a reliable internet connection, a suitable computer, or a quiet place to study. Students from low-income families may therefore experience disadvantages compared with those who have better access to technology. Educational institutions and governments need to consider these differences when introducing digital learning programs.\n\nAnother challenge is the potential for distraction. Smartphones and computers provide access to educational resources, but they also allow students to spend time on social media, games, and entertainment websites. Without effective time management, learners may find it difficult to concentrate on their studies. Teachers and parents can help by encouraging students to establish clear study schedules and create environments that reduce unnecessary distractions.\n\nFurthermore, spending too much time using digital devices may affect students' physical and mental well-being. Long periods of screen use can contribute to eye strain, poor posture, and reduced physical activity. For this reason, students should take regular breaks, exercise, and maintain a healthy balance between online and offline activities. Reading printed books, participating in sports, and communicating with classmates in person remain valuable parts of education.\n\nIn the future, technology will probably continue to influence how people learn. Virtual reality may allow students to explore historical locations or perform simulated scientific experiments. International online classrooms may also make it easier for learners from different countries to exchange ideas and develop communication skills. Nevertheless, successful education will not depend on technology alone. The most effective learning environments will combine useful digital tools with experienced teachers, meaningful interaction, and opportunities for independent thinking.",
+    "QuizId": "4491B984-DD97-422C-9FB1-08DF185BD936",
+    "CreatedAt": "2026-12-08T02:00:32.4048774",
+    "UpdatedAt": "2026-12-08T02:00:32.4048774"
+  },
+  {
+    "Id": "BB9E4947-D398-400C-97D4-C21FF8D48321",
+    "Instruction": "Listen carefully and answer question and choose correct answers",
+    "Passage": "",
+    "AudioUrl": "86f781ed-ce96-4d63-b949-c44777efe50b.mp3",
+    "Image": "",
+    "QuizId": "FC177ECA-E2ED-4185-C372-08DF1857BC99",
+    "CreatedAt": "2026-09-25T10:33:25.8653859",
+    "UpdatedAt": "2026-09-26T04:21:16.4833930"
+  },
+  {
+    "Id": "7CB865E7-89DA-4E0F-8083-C4E60161A64D",
+    "Instruction": "Part 6 - Incomplete Sentences. Choose the word or phrase that best completes each sentence.",
+    "Passage": "Select the most appropriate answer for each incomplete sentence. Pay attention to grammar, vocabulary, and sentence structure.",
+    "QuizId": "B8E7CA50-66EF-41D2-C2DC-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T02:24:10.9604804",
+    "UpdatedAt": "2026-12-08T02:25:24.0211322"
+  },
+  {
+    "Id": "1CDD5DE8-AA25-499C-AFFB-CA4CE64E989E",
+    "Instruction": "Read the following passage carefully and answer the questions.",
+    "Passage": "Starting next Monday, employees at Westbridge Company will be able to work from home two days per week. Employees must discuss their preferred schedule with their supervisors before using the new arrangement. The company introduced this policy after a six-month trial involving several departments. According to the human resources department, the trial resulted in higher employee satisfaction without reducing productivity. Employees who work from home are expected to remain available during normal working hours and attend important meetings online.",
+    "QuizId": "425E85EB-6409-4482-C374-08DF1857BC99",
+    "CreatedAt": "2026-10-06T06:33:01.5792843",
+    "UpdatedAt": "2026-10-06T06:33:01.5792843"
+  },
+  {
+    "Id": "06DBB40D-8176-4F8F-9708-CA89BB882908",
+    "Instruction": "View an image and answer question",
+    "Passage": "",
+    "AudioUrl": "",
+    "Image": "95e6638e-2914-484c-a41e-baea4fc8083a.jpg",
+    "QuizId": "216648F1-B585-4FE1-72E9-08DF12FC4C56",
+    "CreatedAt": "2026-10-04T04:21:11.1458740",
+    "UpdatedAt": "2026-10-04T04:21:11.1458740"
+  },
+  {
+    "Id": "9EB55AE9-2ED7-49A0-B475-D677914C12B8",
+    "Instruction": "View an image and answer question",
+    "Passage": "",
+    "AudioUrl": "",
+    "Image": "da715e3f-9970-4ba5-8260-8e436bc83a9f.jpg",
+    "QuizId": "216648F1-B585-4FE1-72E9-08DF12FC4C56",
+    "CreatedAt": "2026-10-04T04:19:17.0036535",
+    "UpdatedAt": "2026-10-04T04:19:17.0036535"
+  },
+  {
+    "Id": "72BDC24D-A75B-407A-B6FB-E8D353D7DEE7",
+    "Instruction": "Choose the best answer to complete each sentence.",
+    "QuizId": "425E85EB-6409-4482-C374-08DF1857BC99",
+    "CreatedAt": "2026-10-06T06:33:01.5792843",
+    "UpdatedAt": "2026-10-06T06:33:01.5792843"
+  },
+  {
+    "Id": "764837A0-D278-402B-AA2A-F554C1A73EF8",
+    "Instruction": "Read the following statement and choose the best answer for each question.",
+    "QuizId": "851083C9-36FC-4958-C2E1-08DF1C446B2E",
+    "CreatedAt": "2026-10-04T03:59:19.2849229",
+    "UpdatedAt": "2026-10-04T04:06:46.6909437"
+  },
+  {
+    "Id": "1AEBE5FC-B96B-41E0-94A4-FA0D48121370",
+    "Instruction": "Choose the option that correctly completes each complex sentence.",
+    "QuizId": "336A7A2D-5363-4C05-C2DE-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T03:50:50.0690819",
+    "UpdatedAt": "2026-12-08T03:50:50.0690819"
+  },
+  {
+    "Id": "57465390-47C5-4E49-B103-FC9E7F3A12DD",
+    "Instruction": "Choose the most appropriate modal verb or modal perfect construction.",
+    "QuizId": "336A7A2D-5363-4C05-C2DE-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T03:50:50.0690819",
+    "UpdatedAt": "2026-12-08T03:50:50.0690819"
+  },
+  {
+    "Id": "AB5EF5BA-90CF-4AA1-B575-FEB91597B75C",
+    "Instruction": "Read the following statement and choose the best answer for each question.",
+    "QuizId": "851083C9-36FC-4958-C2E1-08DF1C446B2E",
+    "CreatedAt": "2026-10-04T03:59:19.2849229",
+    "UpdatedAt": "2026-10-04T04:06:46.6909437"
+  },
+  {
+    "Id": "16F3077D-D78E-4EBD-8041-FEDCB6FE52E9",
+    "Instruction": "Part 7 - Reading Comprehension. Read the passages carefully and answer the questions. Some questions require True or False answers.",
+    "Passage": "PASSAGE 1: BUSINESS EMAIL\n\nFrom: Sarah Johnson\nTo: All Department Managers\nSubject: Annual Business Conference\n\nDear Department Managers,\n\nI am writing to inform you about our upcoming annual business conference, which will take place on November 18 and 19 at the Grand Central Hotel. This year's conference will focus on improving customer service and developing more effective marketing strategies.\n\nEach department is expected to send at least two representatives. The registration form must be completed by November 5. Employees who register before October 30 will receive a 15 percent discount on the conference fee.\n\nThe company will cover accommodation expenses for employees traveling from outside the city. However, transportation costs must be approved by department managers before tickets are purchased.\n\nA detailed conference schedule will be sent to all registered participants one week before the event. If you have any questions, please contact the Human Resources Department.\n\nBest regards,\nSarah Johnson\nConference Coordinator",
+    "QuizId": "B8E7CA50-66EF-41D2-C2DC-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T02:24:10.9604804",
+    "UpdatedAt": "2026-12-08T02:24:10.9604804"
+  },
+  {
+    "Id": "5BDB97A5-371D-4352-8277-FF7A2B6913BE",
+    "Instruction": "Select the correct verb form. Pay attention to the subjunctive mood and formal expressions.",
+    "QuizId": "336A7A2D-5363-4C05-C2DE-08DF1C446B2E",
+    "CreatedAt": "2026-12-08T03:50:50.0690819",
+    "UpdatedAt": "2026-12-08T03:50:50.0690819"
+  }
+]

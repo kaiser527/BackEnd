@@ -1,0 +1,17 @@
+[
+  {
+    "Id": "7656a3a9-5ef5-44c8-a44f-c9748e1acbdc",
+    "Name": "Admin",
+    "NormalizedName": "ADMIN"
+  },
+  {
+    "Id": "78d78fd2-3ffd-453e-89dc-9ea5b418c7e0",
+    "Name": "User",
+    "NormalizedName": "USER"
+  },
+  {
+    "Id": "7dd0ff95-7e94-4568-97e8-cce01487419f",
+    "Name": "Staff",
+    "NormalizedName": "STAFF"
+  }
+]
