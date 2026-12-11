@@ -1,7 +1,10 @@
 bin/
 obj/
 .vs/
-.git/
 .vscode/
+.git/
+.gitignore
 .env
 appsettings.Development.json
+*.user
+*.suo
