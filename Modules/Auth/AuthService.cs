@@ -99,7 +99,7 @@ namespace BackEnd.Modules.Auth
             var roles = userWithRoles.Roles;
 
             // Validate refresh token expiry
-            if (user.RefreshTokenExpiryTime < DateTime.Now)
+            if (user.RefreshTokenExpiryTime < DateTime.UtcNow)
             {
                 _logger.LogWarning("Refresh token expired for user ID: {UserId}", user.Id);
                 throw new UnauthorizedAccessException("Refresh token expired");
@@ -195,7 +195,7 @@ namespace BackEnd.Modules.Auth
             }
 
             // Validate refresh token expiry
-            if (user.RefreshTokenExpiryTime < DateTime.Now)
+            if (user.RefreshTokenExpiryTime < DateTime.UtcNow)
             {
                 _logger.LogWarning("Refresh token expired for user ID: {UserId}", user.Id);
                 throw new BadHttpRequestException("Refresh token expired");
@@ -247,8 +247,8 @@ namespace BackEnd.Modules.Auth
 
             _logger.LogInformation("User created successfully");
 
-            newUser.CreatedAt = DateTime.Now;
-            newUser.UpdatedAt = DateTime.Now;
+            newUser.CreatedAt = DateTime.UtcNow;
+            newUser.UpdatedAt = DateTime.UtcNow;
 
             var roleResult = await _userManager.AddToRoleAsync(newUser, "User");
             if (!roleResult.Succeeded)
@@ -324,7 +324,7 @@ namespace BackEnd.Modules.Auth
             var refreshTokenHash = SHA256.HashData( Encoding.UTF8.GetBytes(refreshToken));
 
             user.RefreshToken = Convert.ToBase64String(refreshTokenHash);
-            user.RefreshTokenExpiryTime = DateTime.Now.AddDays(2);
+            user.RefreshTokenExpiryTime = DateTime.UtcNow.AddDays(2);
 
             var result = await _userManager.UpdateAsync(user);
 

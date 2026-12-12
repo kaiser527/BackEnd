@@ -90,11 +90,11 @@ namespace BackEnd.Modules.Database
             builder.Entity<QuizHistory>(entity =>
             {
                 entity.Property(x => x.StartedAt)
-                    .HasColumnType("datetimeoffset");
+                    .HasColumnType("timestamp with time zone");
                 entity.Property(x => x.ExpiresAt)
-                    .HasColumnType("datetimeoffset");
+                    .HasColumnType("timestamp with time zone");
                 entity.Property(x => x.SubmittedAt)
-                    .HasColumnType("datetimeoffset");
+                    .HasColumnType("timestamp with time zone");
                 entity.HasKey(x => x.Id);
                 entity.Property(x => x.IsComplete)
                     .HasDefaultValue(false);

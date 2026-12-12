@@ -53,8 +53,15 @@ builder.Services.AddSwaggerGen(c =>
 
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
 {
-    options.UseSqlServer(builder.Configuration.GetConnectionString("sqlConnection"));
+    options.UseNpgsql(builder.Configuration.GetConnectionString("sqlConnection"));
 });
+
+builder.Services.AddHealthChecks()
+    .AddNpgSql(
+        connectionString: builder.Configuration.GetConnectionString("sqlConnection")!,
+        name: "postgresql",
+        tags: ["database", "ready"]
+    );
 
 builder.Services.AddScoped<UserService>();
 builder.Services.AddScoped<TokenService>();
@@ -103,5 +110,12 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
+
+app.MapHealthChecks("/health");
+
+app.MapHealthChecks("/health/ready", new Microsoft.AspNetCore.Diagnostics.HealthChecks.HealthCheckOptions
+{
+    Predicate = check => check.Tags.Contains("ready")
+});
 
 app.Run();

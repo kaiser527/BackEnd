@@ -5,6 +5,7 @@ using BackEnd.Modules.QuizContent.Entities;
 using BackEnd.Modules.User.Entities;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using System.Text.RegularExpressions;
 
 namespace BackEnd.Modules.Database;
 
@@ -17,12 +18,7 @@ public static class DatabaseSeeder
 
     private static string GetSeedFile(string fileName)
     {
-        return Path.Combine(
-            AppContext.BaseDirectory,
-            "Modules",
-            "Database",
-            "Seed",
-            fileName);
+        return Path.Combine(AppContext.BaseDirectory, "Modules", "Database", "Seed", fileName);
     }
 
     private static async Task<List<T>> ReadJsonAsync<T>(
@@ -35,8 +31,14 @@ public static class DatabaseSeeder
 
         var json = await System.IO.File.ReadAllTextAsync(path);
 
-        return JsonSerializer.Deserialize<List<T>>(
-            json, JsonOptions) ?? [];
+        json = Regex.Replace(
+            json,
+            """
+            ("[^"]+"\s*:\s*")(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?)(?!Z|[+-]\d{2}:\d{2})(")
+            """,
+            "$1$2Z$3");
+
+        return JsonSerializer.Deserialize<List<T>>(json, JsonOptions) ?? [];
     }
 
     private static async Task SeedEntityAsync<T>(
@@ -147,12 +149,10 @@ public static class DatabaseSeeder
                 .AnyAsync(x => x.Id == item.RoleId);
 
             if (!userExists)
-                throw new Exception(
-                    $"User {item.UserId} does not exist.");
+                throw new Exception($"User {item.UserId} does not exist.");
 
             if (!roleExists)
-                throw new Exception(
-                    $"Role {item.RoleId} does not exist.");
+                throw new Exception($"Role {item.RoleId} does not exist.");
         }
 
         var entities = userRoles.Select(x =>
