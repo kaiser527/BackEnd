@@ -1,4 +1,5 @@
-﻿using BackEnd.Modules.File.Dto;
+﻿using System.IO.Compression;
+using BackEnd.Modules.File.Dto;
 
 namespace BackEnd.Modules.File
 {
@@ -52,6 +53,159 @@ namespace BackEnd.Modules.File
                 }
             }
         };
+
+        public async Task<FileImportResult> ImportZipAsync(
+            Stream zipStream,
+            CancellationToken cancellationToken = default)
+        {
+            const long maxTotalSize = 500L * 1024 * 1024;
+            const int maxEntries = 10000;
+
+            var imported = 0;
+            var skipped = 0;
+            long totalSize = 0;
+
+            using var archive = new ZipArchive(
+                zipStream,
+                ZipArchiveMode.Read,
+                leaveOpen: true
+            );
+
+            if (archive.Entries.Count > maxEntries)
+                throw new BadHttpRequestException("Too many files in ZIP.");
+
+            foreach (var entry in archive.Entries)
+            {
+                cancellationToken.ThrowIfCancellationRequested();
+
+                var entryName = entry.FullName.Replace('\\', '/');
+
+                // Skip directory entries
+                if (entryName.EndsWith('/'))
+                    continue;
+
+                var parts = entryName.Split('/');
+
+                // Expected: images/user/file.png or audio/quiz/file.mp3
+                if (parts.Length < 3)
+                {
+                    skipped++;
+                    continue;
+                }
+
+                var type = parts[0].ToLowerInvariant() switch
+                {
+                    "images" => FileType.Image,
+                    "audio" => FileType.Audio,
+                    _ => (FileType?)null
+                };
+
+                if (type == null)
+                {
+                    skipped++;
+                    continue;
+                }
+
+                // Prevent directory traversal
+                if (parts.Any(p =>
+                    string.IsNullOrWhiteSpace(p) ||
+                    p == "." ||
+                    p == ".."))
+                {
+                    skipped++;
+                    continue;
+                }
+
+                var fileType = type.Value;
+                var extension = Path.GetExtension(parts[^1]).ToLowerInvariant();
+
+                if (!_allowedExtensions[fileType].Contains(extension))
+                {
+                    skipped++;
+                    continue;
+                }
+
+                // Respect existing image/audio size limits
+                if (entry.Length == 0 ||
+                    entry.Length > _maxFileSize[fileType])
+                {
+                    skipped++;
+                    continue;
+                }
+
+                totalSize += entry.Length;
+
+                if (totalSize > maxTotalSize)
+                    throw new BadHttpRequestException(
+                        "ZIP exceeds the maximum total extracted size."
+                    );
+
+                var root = fileType == FileType.Image
+                    ? _imageRoot
+                    : _audioRoot;
+
+                // Remove the first segment (images/ or audio/)
+                var relativePath = Path.Combine([.. parts.Skip(1)]);
+
+                var destination = Path.GetFullPath(
+                    Path.Combine(root, relativePath)
+                );
+
+                var rootPrefix = Path.GetFullPath(root)
+                    .TrimEnd(Path.DirectorySeparatorChar)
+                    + Path.DirectorySeparatorChar;
+
+                if (!destination.StartsWith(
+                    rootPrefix,
+                    OperatingSystem.IsWindows()
+                        ? StringComparison.OrdinalIgnoreCase
+                        : StringComparison.Ordinal))
+                {
+                    skipped++;
+                    continue;
+                }
+
+                // Never overwrite existing files
+                if (System.IO.File.Exists(destination))
+                {
+                    skipped++;
+                    continue;
+                }
+
+                var directory = Path.GetDirectoryName(destination)!;
+
+                Directory.CreateDirectory(directory);
+
+                try
+                {
+                    await using var input = entry.Open();
+
+                    await using var output = new FileStream(
+                        destination,
+                        FileMode.CreateNew,
+                        FileAccess.Write,
+                        FileShare.None,
+                        81920,
+                        useAsync: true
+                    );
+
+                    await input.CopyToAsync(output, cancellationToken);
+
+                    imported++;
+                }
+                catch (IOException)
+                {
+                    skipped++;
+                }
+            }
+
+            return new FileImportResult
+            {
+                Imported = imported,
+                Skipped = skipped,
+                TotalExtractedSize = totalSize
+            };
+        }
 
         public async Task<string> UploadAsync(IFormFile file, UploadFolder folder, FileType type)
         {

@@ -34,5 +34,34 @@ namespace BackEnd.Modules.File
                 });
             }, _mapper);
         }
+
+        [HttpPost("import")]
+        [Authorize(Roles = "Admin")]
+        [RequestSizeLimit(600_000_000)]
+        [RequestFormLimits(MultipartBodyLengthLimit = 600_000_000)]
+        public async Task<IActionResult> ImportZip(IFormFile zipFile)
+        {
+            return await ExceptionWrapper.Execute(async () =>
+            {
+                if (zipFile == null || zipFile.Length == 0)
+                    throw new BadHttpRequestException("No ZIP file uploaded.");
+
+                if (!Path.GetExtension(zipFile.FileName).Equals(".zip", StringComparison.OrdinalIgnoreCase))
+                {
+                    throw new BadHttpRequestException("Only ZIP files are allowed.");
+                }
+
+                await using var stream = zipFile.OpenReadStream();
+
+                var result = await _fileService.ImportZipAsync(stream);
+
+                return Ok(new ApiResponse<FileImportResult>
+                {
+                    StatusCode = 200,
+                    Message = "Files imported successfully",
+                    Result = result
+                });
+            }, _mapper);
+        }
     }
 }
