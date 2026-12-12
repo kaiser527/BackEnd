@@ -9,6 +9,7 @@ using BackEnd.Utils.Core;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
 using System.Text.Json.Serialization;
+using Microsoft.Extensions.FileProviders;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -105,6 +106,20 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseStaticFiles();
+
+var uploadRoot = builder.Configuration[
+    "FileUpload:StaticRoot"
+] ?? "/var/data/uploads";
+
+Directory.CreateDirectory(uploadRoot);
+
+app.UseStaticFiles(new StaticFileOptions
+{
+    FileProvider = new PhysicalFileProvider(
+        Path.GetFullPath(uploadRoot)
+    ),
+    RequestPath = "/uploads"
+});
 
 app.UseAuthentication();
 app.UseAuthorization();

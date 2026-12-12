@@ -4,8 +4,23 @@ namespace BackEnd.Modules.File
 {
     public class FileService(IConfiguration configuration)
     {
-        private readonly string _imageRoot = configuration["FileUpload:ImageUploadDir"]!;
-        private readonly string _audioRoot = configuration["FileUpload:AudioUploadDir"]!;
+        private readonly string _imageRoot =
+            Path.GetFullPath(configuration["FileUpload:ImageUploadDir"]
+                ?? "wwwroot/uploads/images");
+
+        private readonly string _audioRoot =
+            Path.GetFullPath(configuration["FileUpload:AudioUploadDir"]
+                ?? "wwwroot/uploads/audio");
+
+        private string GetFolderPath(FileType type, UploadFolder folder)
+        {
+            var root = type == FileType.Image ? _imageRoot : _audioRoot;
+
+            return Path.Combine(
+                root,
+                folder.ToString().ToLowerInvariant()
+            );
+        }
 
         private readonly Dictionary<FileType, string[]> _allowedExtensions = new()
         {
@@ -42,9 +57,7 @@ namespace BackEnd.Modules.File
         {
             Validate(file, type);
 
-            var root = type == FileType.Image ? _imageRoot : _audioRoot;
-
-            var folderPath = Path.Combine(Directory.GetCurrentDirectory(), root, folder.ToString().ToLower());
+            var folderPath = GetFolderPath(type, folder);
 
             Directory.CreateDirectory(folderPath);
 
@@ -54,7 +67,7 @@ namespace BackEnd.Modules.File
 
             var fullPath = Path.Combine(folderPath, fileName);
 
-            using var stream = new FileStream(fullPath, FileMode.Create);
+            await using var stream = new FileStream(fullPath, FileMode.Create);
 
             await file.CopyToAsync(stream);
 
@@ -84,18 +97,21 @@ namespace BackEnd.Modules.File
                 throw new BadHttpRequestException("File exceeds maximum size.");
         }
 
-        public Task CleanupUnusedFilesAsync(FileType type, UploadFolder folder, IEnumerable<string> usedFiles)
+        public Task CleanupUnusedFilesAsync(FileType type, UploadFolder folder,IEnumerable<string> usedFiles)
         {
-            var root = type == FileType.Image ? _imageRoot : _audioRoot;
-
-            var folderPath = Path.Combine(Directory.GetCurrentDirectory(), root, folder.ToString().ToLower());
+            var folderPath = GetFolderPath(type, folder);
 
             if (!Directory.Exists(folderPath))
                 return Task.CompletedTask;
 
-            var used = usedFiles.Select(Path.GetFileName).ToHashSet(StringComparer.OrdinalIgnoreCase);
+            var used = usedFiles
+                .Select(Path.GetFileName)
+                .ToHashSet(StringComparer.OrdinalIgnoreCase);
 
-            var protectedFiles = _protectedFiles.TryGetValue(folder, out var files) ? files : [];
+            var protectedFiles = _protectedFiles.TryGetValue(
+                folder,
+                out var files
+            ) ? files : [];
 
             foreach (var file in Directory.GetFiles(folderPath))
             {
@@ -105,9 +121,7 @@ namespace BackEnd.Modules.File
                     continue;
 
                 if (!used.Contains(fileName))
-                {
                     System.IO.File.Delete(file);
-                }
             }
 
             return Task.CompletedTask;
